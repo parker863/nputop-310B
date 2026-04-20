@@ -1,0 +1,6 @@
+[project]
+name = "nputop"
+version = "0.1.0"
+description = "nvitop-like TUI monitor for Ascend NPU devices"
+requires-python = ">=3.11"
+dependencies = ["psutil>=5.9"]
